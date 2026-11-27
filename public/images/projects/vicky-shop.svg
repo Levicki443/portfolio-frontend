@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+  <rect width="800" height="500" fill="#101827"/>
+  <circle cx="400" cy="250" r="180" fill="#2563EB" opacity="0.12"/>
+  <rect x="250" y="120" width="300" height="260" rx="20" fill="#1E293B" stroke="#334155" stroke-width="2"/>
+  <rect x="280" y="150" width="240" height="120" rx="12" fill="#2563EB" opacity="0.25"/>
+  <circle cx="400" cy="210" r="30" fill="#2563EB"/>
+  <path d="M390 210 L410 210 M400 200 L400 220" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+  <rect x="280" y="295" width="140" height="14" rx="4" fill="#FFFFFF" opacity="0.8"/>
+  <rect x="280" y="320" width="90" height="10" rx="4" fill="#60A5FA"/>
+  <rect x="280" y="345" width="240" height="12" rx="4" fill="#334155"/>
+  <text x="400" y="440" font-family="system-ui, sans-serif" font-size="22" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Vicky-Shop</text>
+  <text x="400" y="468" font-family="system-ui, sans-serif" font-size="14" fill="#94A3B8" text-anchor="middle">Plateforme e-commerce vendeurs</text>
+</svg>
+
