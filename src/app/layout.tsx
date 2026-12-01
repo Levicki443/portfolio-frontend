@@ -4,6 +4,7 @@ import { ThemeProvider } from "@/context/ThemeContext";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
+import { ScrollProgressBar } from "@/components/ScrollProgressBar";
 import { profileData } from "@/data/profile";
 
 export const metadata: Metadata = {
@@ -49,6 +50,7 @@ export default function RootLayout({
       </head>
       <body className="flex flex-col min-h-screen antialiased bg-surface-primary text-content-primary">
         <ThemeProvider>
+          <ScrollProgressBar />
           <Header />
           <main className="flex-1">{children}</main>
           <Footer />

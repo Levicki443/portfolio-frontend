@@ -1,16 +1,61 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
-  <rect width="800" height="500" fill="#101827"/>
-  <circle cx="400" cy="250" r="180" fill="#2563EB" opacity="0.12"/>
-  <rect x="250" y="120" width="300" height="260" rx="20" fill="#1E293B" stroke="#334155" stroke-width="2"/>
-  <rect x="280" y="160" width="240" height="90" rx="14" fill="#2563EB" opacity="0.3"/>
-  <rect x="300" y="180" width="45" height="35" rx="4" fill="#60A5FA"/>
-  <rect x="360" y="180" width="45" height="35" rx="4" fill="#60A5FA"/>
-  <rect x="420" y="180" width="45" height="35" rx="4" fill="#60A5FA"/>
-  <circle cx="330" cy="250" r="14" fill="#FFFFFF"/>
-  <circle cx="470" cy="250" r="14" fill="#FFFFFF"/>
-  <rect x="280" y="315" width="150" height="12" rx="4" fill="#FFFFFF" opacity="0.8"/>
-  <rect x="280" y="340" width="100" height="10" rx="4" fill="#60A5FA"/>
-  <text x="400" y="440" font-family="system-ui, sans-serif" font-size="22" font-weight="bold" fill="#FFFFFF" text-anchor="middle">GareLink</text>
-  <text x="400" y="468" font-family="system-ui, sans-serif" font-size="14" fill="#94A3B8" text-anchor="middle">Billetterie & gestion de gares routières</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="bg-gl" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B111B"/>
+      <stop offset="100%" stop-color="#131D2E"/>
+    </linearGradient>
+    <radialGradient id="glow-gl" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid-gl" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E293B" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg-gl)"/>
+  <rect width="800" height="450" fill="url(#grid-gl)" opacity="0.6"/>
+  <rect width="800" height="450" fill="url(#glow-gl)"/>
 
+  <!-- Interface GareLink : Plan de sièges & Billet QR -->
+  <rect x="85" y="48" width="630" height="354" rx="18" fill="#101827" stroke="#334155" stroke-width="1.5"/>
+
+  <!-- Plan des sièges autocar -->
+  <rect x="115" y="76" width="350" height="296" rx="14" fill="#162032" stroke="#1E293B"/>
+  <rect x="135" y="96" width="135" height="12" rx="4" fill="#FFFFFF" opacity="0.9"/>
+  <rect x="135" y="116" width="85" height="8" rx="3" fill="#60A5FA"/>
+
+  <!-- Rangées de sièges -->
+  <rect x="148" y="148" width="44" height="36" rx="8" fill="#1E293B" stroke="#334155"/>
+  <rect x="204" y="148" width="44" height="36" rx="8" fill="#2563EB"/>
+  <rect x="288" y="148" width="44" height="36" rx="8" fill="#1E293B" stroke="#334155"/>
+  <rect x="344" y="148" width="44" height="36" rx="8" fill="#1E293B" stroke="#334155"/>
+
+  <rect x="148" y="198" width="44" height="36" rx="8" fill="#10B981" opacity="0.3" stroke="#10B981"/>
+  <rect x="204" y="198" width="44" height="36" rx="8" fill="#10B981" opacity="0.3" stroke="#10B981"/>
+  <rect x="288" y="198" width="44" height="36" rx="8" fill="#2563EB"/>
+  <rect x="344" y="198" width="44" height="36" rx="8" fill="#1E293B" stroke="#334155"/>
+
+  <rect x="148" y="248" width="44" height="36" rx="8" fill="#1E293B" stroke="#334155"/>
+  <rect x="204" y="248" width="44" height="36" rx="8" fill="#1E293B" stroke="#334155"/>
+  <rect x="288" y="248" width="44" height="36" rx="8" fill="#1E293B" stroke="#334155"/>
+  <rect x="344" y="248" width="44" height="36" rx="8" fill="#2563EB"/>
+
+  <rect x="148" y="298" width="44" height="36" rx="8" fill="#2563EB"/>
+  <rect x="204" y="298" width="44" height="36" rx="8" fill="#1E293B" stroke="#334155"/>
+  <rect x="288" y="298" width="44" height="36" rx="8" fill="#10B981" opacity="0.3" stroke="#10B981"/>
+  <rect x="344" y="298" width="44" height="36" rx="8" fill="#1E293B" stroke="#334155"/>
+
+  <!-- Billet Numérique & QR Code -->
+  <rect x="485" y="76" width="200" height="296" rx="14" fill="#162032" stroke="#2563EB" stroke-opacity="0.5"/>
+  <rect x="505" y="96" width="100" height="10" rx="4" fill="#60A5FA"/>
+  <rect x="505" y="114" width="140" height="12" rx="4" fill="#FFFFFF" opacity="0.9"/>
+  <line x1="505" y1="146" x2="665" y2="146" stroke="#334155" stroke-dasharray="5 5"/>
+  <!-- Cadre QR Code stylisé -->
+  <rect x="530" y="168" width="110" height="110" rx="12" fill="#0B111B" stroke="#334155"/>
+  <rect x="546" y="184" width="28" height="28" rx="4" fill="none" stroke="#60A5FA" stroke-width="3"/>
+  <rect x="596" y="184" width="28" height="28" rx="4" fill="none" stroke="#60A5FA" stroke-width="3"/>
+  <rect x="546" y="234" width="28" height="28" rx="4" fill="none" stroke="#60A5FA" stroke-width="3"/>
+  <rect x="596" y="234" width="14" height="14" rx="2" fill="#2563EB"/>
+  <rect x="614" y="248" width="10" height="14" rx="2" fill="#10B981"/>
+  <rect x="525" y="302" width="120" height="34" rx="9" fill="#2563EB"/>
+</svg>

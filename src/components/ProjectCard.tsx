@@ -1,4 +1,5 @@
 import React from "react";
+import Image from "next/image";
 import Link from "next/link";
 import { ArrowUpRight, CheckCircle2, Clock } from "lucide-react";
 import { Project } from "@/types";
@@ -9,36 +10,46 @@ interface ProjectCardProps {
 
 /**
  * Carte de présentation d'un projet conforme au Cahier des charges.
- * Affiche le statut, la description, les fonctionnalités clés et les technologies.
+ * Affiche l'aperçu visuel, le statut, la description et les fonctionnalités clés.
  */
 export function ProjectCard({ project }: ProjectCardProps) {
   const isFinished = project.status === "Terminé";
 
   return (
-    <div className="group relative flex flex-col rounded-2xl border border-border-subtle bg-surface-card p-6 shadow-sm hover:border-electric/60 hover:shadow-glow hover:-translate-y-1 transition-all duration-300">
-      {/* En-tête de la carte : Badge statut */}
-      <div className="flex items-center justify-between gap-3 mb-4">
-        <span
-          className={`inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold ${
-            isFinished
-              ? "bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border border-emerald-500/20"
-              : "bg-amber-500/10 text-amber-600 dark:text-amber-400 border border-amber-500/20"
-          }`}
-        >
-          {isFinished ? (
-            <CheckCircle2 className="w-3.5 h-3.5" />
-          ) : (
-            <Clock className="w-3.5 h-3.5" />
-          )}
-          <span>{project.status}</span>
-        </span>
+    <div className="group relative flex flex-col rounded-2xl border border-border-subtle bg-surface-card overflow-hidden shadow-sm hover:border-electric/60 hover:shadow-glow hover:-translate-y-1 transition-all duration-200">
+      {/* Aperçu visuel 16:9 */}
+      <div className="relative aspect-[16/9] w-full overflow-hidden bg-night border-b border-border-subtle">
+        <Image
+          src={project.coverImage}
+          alt={`Aperçu du projet ${project.title}`}
+          fill
+          className="object-cover object-center group-hover:scale-105 transition-transform duration-300"
+          sizes="(max-width: 768px) 100vw, 400px"
+        />
+        <div className="absolute top-3 right-3">
+          <span
+            className={`inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold backdrop-blur-sm ${
+              isFinished
+                ? "bg-night/85 text-emerald-400 border border-emerald-500/40"
+                : "bg-night/85 text-amber-400 border border-amber-500/40"
+            }`}
+          >
+            {isFinished ? (
+              <CheckCircle2 className="w-3.5 h-3.5" />
+            ) : (
+              <Clock className="w-3.5 h-3.5" />
+            )}
+            <span>{project.status}</span>
+          </span>
+        </div>
+      </div>
 
+      <div className="p-6 flex flex-col flex-1">
         {project.completionDate && (
-          <span className="text-xs text-content-muted">
+          <span className="text-xs text-content-muted mb-1">
             {project.completionDate}
           </span>
         )}
-      </div>
 
       {/* Titre & Slogan */}
       <h3 className="text-xl font-bold text-content-primary group-hover:text-electric transition-colors">
@@ -78,6 +89,7 @@ export function ProjectCard({ project }: ProjectCardProps) {
           <span>Consulter la fiche détaillée</span>
           <ArrowUpRight className="w-4 h-4 transition-transform duration-150 group-hover/link:translate-x-0.5 group-hover/link:-translate-y-0.5" />
         </Link>
+      </div>
       </div>
     </div>
   );

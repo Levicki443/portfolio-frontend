@@ -116,25 +116,25 @@ export const servicesData: Service[] = [
     iconName: "Cpu",
   },
   {
-    id: "transformation-numerique",
-    title: "Conseil & Transformation numérique",
+    id: "community-management-marketing-digital",
+    title: "Community management et marketing digital",
     shortDescription:
-      "Accompagnement technique et stratégique pour guider les PME et entrepreneurs vers une transition digitale réussie.",
+      "Gestion stratégique de votre présence sociale, création de contenus engageants et campagnes digitales ciblées pour développer votre visibilité.",
     detailedDescription:
-      "Diagnostic complet de vos besoins numériques, choix des technologies adéquates et accompagnement pas à pas pour assurer la pérennité et la croissance de vos projets informatiques.",
+      "Accompagnement complet pour bâtir une communauté fidèle autour de votre marque, dynamiser vos réseaux sociaux et transformer votre audience en clients réguliers grâce à des stratégies digitales mesurables.",
     needsSolved: [
-      "Incertitude sur la technologie ou la solution à adopter",
-      "Projets numériques bloqués ou sans feuille de route claire",
-      "Nécessité de former ses équipes aux bonnes pratiques web",
+      "Manque de régularité et de cohérence dans la communication en ligne",
+      "Faible engagement et portée limitée sur les réseaux sociaux",
+      "Besoin de convertir les abonnés en prospects qualifiés",
     ],
     features: [
-      "Audit technique et cahier de recommandations claires",
-      "Feuille de route technologique adaptée à votre budget",
-      "Suivi personnalisé du cycle de vie de votre projet",
-      "Veille technologique et accompagnement méthodologique",
+      "Stratégie éditoriale et calendrier de publication mensuel",
+      "Création de visuels et contenus à fort taux d'engagement",
+      "Animation de communauté et modération réactive",
+      "Suivi des performances et optimisation des campagnes",
     ],
     whatsappMessage:
-      "Bonjour OUATTARA ALI, je souhaite bénéficier de vos conseils pour accélérer la transformation numérique de mon projet.",
+      "Bonjour OUATTARA ALI, je souhaite collaborer avec vous pour le community management et le marketing digital de mon activité.",
     iconName: "Smartphone",
   },
 ];

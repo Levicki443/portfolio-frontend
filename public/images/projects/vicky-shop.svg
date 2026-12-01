@@ -1,14 +1,61 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
-  <rect width="800" height="500" fill="#101827"/>
-  <circle cx="400" cy="250" r="180" fill="#2563EB" opacity="0.12"/>
-  <rect x="250" y="120" width="300" height="260" rx="20" fill="#1E293B" stroke="#334155" stroke-width="2"/>
-  <rect x="280" y="150" width="240" height="120" rx="12" fill="#2563EB" opacity="0.25"/>
-  <circle cx="400" cy="210" r="30" fill="#2563EB"/>
-  <path d="M390 210 L410 210 M400 200 L400 220" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
-  <rect x="280" y="295" width="140" height="14" rx="4" fill="#FFFFFF" opacity="0.8"/>
-  <rect x="280" y="320" width="90" height="10" rx="4" fill="#60A5FA"/>
-  <rect x="280" y="345" width="240" height="12" rx="4" fill="#334155"/>
-  <text x="400" y="440" font-family="system-ui, sans-serif" font-size="22" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Vicky-Shop</text>
-  <text x="400" y="468" font-family="system-ui, sans-serif" font-size="14" fill="#94A3B8" text-anchor="middle">Plateforme e-commerce vendeurs</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="bg-vs" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B111B"/>
+      <stop offset="100%" stop-color="#131D2E"/>
+    </linearGradient>
+    <radialGradient id="glow-vs" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid-vs" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E293B" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg-vs)"/>
+  <rect width="800" height="450" fill="url(#grid-vs)" opacity="0.6"/>
+  <rect width="800" height="450" fill="url(#glow-vs)"/>
 
+  <!-- Fenêtre d'application E-Commerce -->
+  <rect x="85" y="48" width="630" height="354" rx="18" fill="#101827" stroke="#334155" stroke-width="1.5"/>
+  <!-- Barre supérieure navigateur -->
+  <rect x="85" y="48" width="630" height="38" rx="18" fill="#162032"/>
+  <rect x="85" y="70" width="630" height="16" fill="#162032"/>
+  <circle cx="112" cy="67" r="5" fill="#475569"/>
+  <circle cx="130" cy="67" r="5" fill="#475569"/>
+  <circle cx="148" cy="67" r="5" fill="#475569"/>
+  <rect x="260" y="59" width="280" height="16" rx="8" fill="#0B111B" stroke="#1E293B"/>
+
+  <!-- En-tête boutique -->
+  <rect x="115" y="104" width="120" height="14" rx="4" fill="#FFFFFF" opacity="0.9"/>
+  <rect x="585" y="100" width="100" height="24" rx="8" fill="#2563EB"/>
+  <circle cx="605" cy="112" r="5" fill="#FFFFFF"/>
+  <rect x="618" y="108" width="52" height="8" rx="3" fill="#FFFFFF" opacity="0.9"/>
+
+  <!-- Grille de 3 produits -->
+  <rect x="115" y="144" width="175" height="226" rx="12" fill="#162032" stroke="#1E293B"/>
+  <rect x="129" y="158" width="147" height="108" rx="8" fill="#1E293B"/>
+  <circle cx="202" cy="212" r="24" fill="#2563EB" opacity="0.25"/>
+  <path d="M188 205 H216 L212 225 H192 Z" fill="none" stroke="#60A5FA" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M196 205 A6 6 0 0 1 208 205" fill="none" stroke="#60A5FA" stroke-width="2.5"/>
+  <rect x="129" y="282" width="105" height="10" rx="4" fill="#FFFFFF" opacity="0.85"/>
+  <rect x="129" y="302" width="65" height="8" rx="4" fill="#60A5FA"/>
+  <rect x="129" y="328" width="147" height="26" rx="7" fill="#2563EB"/>
+
+  <rect x="312" y="144" width="175" height="226" rx="12" fill="#162032" stroke="#2563EB" stroke-opacity="0.5"/>
+  <rect x="326" y="158" width="147" height="108" rx="8" fill="#1E293B"/>
+  <circle cx="399" cy="212" r="24" fill="#2563EB" opacity="0.35"/>
+  <rect x="385" y="198" width="28" height="28" rx="6" fill="none" stroke="#FFFFFF" stroke-width="2.5"/>
+  <circle cx="399" cy="212" r="6" fill="#60A5FA"/>
+  <rect x="326" y="282" width="115" height="10" rx="4" fill="#FFFFFF" opacity="0.85"/>
+  <rect x="326" y="302" width="75" height="8" rx="4" fill="#10B981"/>
+  <rect x="326" y="328" width="147" height="26" rx="7" fill="#2563EB"/>
+
+  <rect x="509" y="144" width="175" height="226" rx="12" fill="#162032" stroke="#1E293B"/>
+  <rect x="523" y="158" width="147" height="108" rx="8" fill="#1E293B"/>
+  <circle cx="596" cy="212" r="24" fill="#2563EB" opacity="0.25"/>
+  <path d="M584 218 L596 200 L608 218 Z" fill="none" stroke="#60A5FA" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="523" y="282" width="95" height="10" rx="4" fill="#FFFFFF" opacity="0.85"/>
+  <rect x="523" y="302" width="60" height="8" rx="4" fill="#60A5FA"/>
+  <rect x="523" y="328" width="147" height="26" rx="7" fill="#1E293B" stroke="#334155"/>
+</svg>
